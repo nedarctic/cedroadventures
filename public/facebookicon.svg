@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="39.453" height="39.214" viewBox="0 0 39.453 39.214">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_11" data-name="Path 11" d="M22.908,39.211v-13.8h4.472c.3-1.906.585-3.765.881-5.671H22.787v-.595c0-1.032,0-2.064,0-3.1a2.789,2.789,0,0,1,3.007-3.03c.876-.019,1.753,0,2.663,0V8.131c-.706-.083-1.429-.183-2.155-.253a13.891,13.891,0,0,0-4.117.065,6.386,6.386,0,0,0-5.37,5.764c-.2,1.821-.117,3.673-.16,5.51,0,.159,0,.32,0,.521H11.688v5.671h4.947V39.2A19.721,19.721,0,0,1,19.489,0,19.735,19.735,0,0,1,22.909,39.21Z" transform="translate(-0.001 0.003)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="facebookicon" transform="translate(9.999 -4.997)">
+    <g id="Group_43" data-name="Group 43" transform="translate(-9.999 4.997)" clip-path="url(#clip-path)">
+      <ellipse id="Ellipse_9" data-name="Ellipse 9" cx="19.728" cy="19.607" rx="19.728" ry="19.607" transform="translate(-0.001 0)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

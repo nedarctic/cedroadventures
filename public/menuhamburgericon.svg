@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57" height="53" viewBox="0 0 57 53">
+  <g id="menuhamburgericon" transform="translate(772 -127)">
+    <g id="Rectangle_84" data-name="Rectangle 84" transform="translate(-772 127)" fill="#fff" stroke="#707070" stroke-width="1">
+      <rect width="57" height="53" rx="10" stroke="none"/>
+      <rect x="0.5" y="0.5" width="56" height="52" rx="9.5" fill="none"/>
+    </g>
+    <path id="Path_388" data-name="Path 388" d="M-1331.333,27.428h21.045" transform="translate(577.205 136.823)" fill="none" stroke="#603813" stroke-linecap="round" stroke-width="7"/>
+    <path id="Path_387" data-name="Path 387" d="M-1331.333,27.428h21.045" transform="translate(577.205 125.967)" fill="none" stroke="#603813" stroke-linecap="round" stroke-width="7"/>
+    <path id="Path_386" data-name="Path 386" d="M-1331.333,27.428h21.045" transform="translate(577.205 115.112)" fill="none" stroke="#603813" stroke-linecap="round" stroke-width="7"/>
+  </g>
+</svg>
