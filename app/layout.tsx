@@ -6,6 +6,7 @@ import { Footer } from "./components/Footer";
 // import apolloClient from "./lib/apollo";
 import type { Metadata } from "next";
 import { AppProviders } from "./providers";
+import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -55,6 +56,20 @@ export default function RootLayout({
         {/* <ApolloProvider client={apolloClient}> */}
         <AppProviders>
           <div className="flex flex-col justify-center">
+            {/* Google Analytics */}
+            <Script
+              src="https://www.googletagmanager.com/gtag/js?id=G-0D9S1QS8S3"
+              strategy="afterInteractive"
+            />
+
+            <Script id="ga-analytics" strategy="afterInteractive">
+              {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-0D9S1QS8S3');
+          `}
+            </Script>
             <Header />
             {children}
             <Footer />
