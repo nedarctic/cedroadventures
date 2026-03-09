@@ -149,6 +149,7 @@ export const Footer = () => {
                         <div className="flex-1 flex justify-center space-x-4 items-center">
                             <Link href="tel:+254721174008" className="sm:w-3 sm:h-3 md:w-4 md:h-4 lg:w-5 lg:h-5 xl:w-6 xl:h-6"><Image src="/phoneicon.svg" alt="Phone icon" width={24} height={24} /></Link>
                             <Link href="tel:+254721174008" className={`${mohave.className} font-light lg:text-[18px] text-[16px] text-white`}>+254721174008</Link>
+                            <Link href="tel:+254712872764" className={`${mohave.className} font-light lg:text-[18px] text-[16px] text-white`}>+254712872764</Link>
                         </div>
                     </div>
 

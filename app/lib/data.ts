@@ -152,6 +152,7 @@ export const teamData = [
     { name: "Lorna Tangus", alt: "Lorna Tangus Image", designation: "Founder & Travel and Tour Specialist", path: "/lornaprofile.png", website: "https://cedroadventures.com/" },
     { name: "Kelvin Kimutai", alt: "Kelvin Kimutai Image", designation: "Finance and Operations Manager", path: "/kelvinprofile.png", website: "https://cedroadventures.com/" },
     { name: "Tabitha Chebet", alt: "Tabitha Chebet Image", designation: "Tour Consultant", path: "/tabithaprofile.png", website: "https://www.facebook.com/tabitha.chebet.31" },
+    { name: "Jennifer Bor", alt: "Jennifer Bor Image", designation: "Tour coordinator", path: "/jenniffer.jpeg", website: "https://www.facebook.com/tabitha.chebet.31" },
     { name: "Justus Kimtai", alt: "Justus Kimtai Image", designation: "Software Developer", path: "/justusprofile.png", website: "https://justuskimtai.com/" }
 ];
 
