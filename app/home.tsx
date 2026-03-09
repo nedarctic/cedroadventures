@@ -151,7 +151,7 @@ export default function Home() {
         <div className="flex flex-col justify-center items-center">
 
             {/* Landing page section  */}
-            <div className="relative w-full h-screen lg:h-[600px] overflow-hidden bg-black flex justify-center items-center">
+            <div className="relative w-full h-screen overflow-hidden bg-black flex justify-center items-center">
 
                 {/* Landing page image sliding section  */}
                 <div className="relative w-full h-full">
