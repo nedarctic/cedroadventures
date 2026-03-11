@@ -40,5 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-
-./cedrobuild/node_modules
+# build
+./cedrobuild
+./cedrobuild.zip
